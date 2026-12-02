@@ -1,6 +1,6 @@
 # ControlFisc · Inteligência de Dados Fiscais
 
-Sistema local para diagnóstico, reparametrização e simulação fiscal de NF-e, desenvolvido pela **Lordam Intelligence**.
+Sistema local para diagnóstico, reparametrização e simulação fiscal de NF-e, desenvolvido para **Projeto prático de sistemas aplicado em negoócios**
 
 ## Como usar
 
