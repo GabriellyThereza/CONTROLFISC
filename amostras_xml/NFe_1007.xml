@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35264676766560087544773691528287317695587577" versao="4.00">
+      <ide>
+        <cUF>35</cUF><natOp>VENDA</natOp><mod>55</mod><serie>1</serie>
+        <nNF>1007</nNF><dhEmi>2026-04-18T10:00:00-03:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest>
+      </ide>
+      <emit>
+        <CNPJ>12345678000199</CNPJ><xNome>DISTRIBUIDORA EXEMPLO LTDA</xNome>
+        <CNAE>4649499</CNAE><CRT>3</CRT>
+      </emit>
+      <dest>
+        <CNPJ>55666777000122</CNPJ><xNome>GAMA LOGISTICA LTDA</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>P-1006</cProd><xProd>MESA ESCRITORIO 1,40M</xProd>
+          <NCM>1234</NCM><CFOP>5102</CFOP>
+          <qCom>11</qCom><vUnCom>2249.95</vUnCom><vProd>24749.45</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><orig>0</orig><CST>00</CST></ICMS00></ICMS>
+          <IBSCBS>
+            <CST>000</CST>
+            <cClassTrib>000001</cClassTrib>
+            <gIBSCBS>
+              <vBC>24749.45</vBC>
+              <gIBSUF><pIBSUF>0.10</pIBSUF><vIBSUF>24.75</vIBSUF></gIBSUF>
+              <gCBS><pCBS>0.90</pCBS><vCBS>222.75</vCBS></gCBS>
+            </gIBSCBS>
+          </IBSCBS>
+        </imposto>
+      </det>
+      <total><ICMSTot><vNF>24749.45</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+</nfeProc>

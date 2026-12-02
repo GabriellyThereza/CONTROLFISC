@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35267043619741857929592963757815042685724256" versao="4.00">
+      <ide>
+        <cUF>35</cUF><natOp>VENDA</natOp><mod>55</mod><serie>1</serie>
+        <nNF>1015</nNF><dhEmi>2026-02-14T10:00:00-03:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest>
+      </ide>
+      <emit>
+        <CNPJ>12345678000199</CNPJ><xNome>DISTRIBUIDORA EXEMPLO LTDA</xNome>
+        <CNAE>4649499</CNAE><CRT>3</CRT>
+      </emit>
+      <dest>
+        <CNPJ>55666777000122</CNPJ><xNome>GAMA LOGISTICA LTDA</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>P-1002</cProd><xProd>ROTEADOR WIFI 6 DUAL BAND</xProd>
+          <NCM>85176255</NCM><CFOP>5102</CFOP>
+          <qCom>3</qCom><vUnCom>3790.45</vUnCom><vProd>11371.35</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><orig>0</orig><CST>00</CST></ICMS00></ICMS>
+          <IBSCBS>
+            <CST>000</CST>
+            <gIBSCBS>
+              <vBC>11371.35</vBC>
+              <gIBSUF><pIBSUF>0.10</pIBSUF><vIBSUF>11.37</vIBSUF></gIBSUF>
+              <gCBS><pCBS>0.90</pCBS><vCBS>102.34</vCBS></gCBS>
+            </gIBSCBS>
+          </IBSCBS>
+        </imposto>
+      </det>
+      <total><ICMSTot><vNF>11371.35</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+</nfeProc>

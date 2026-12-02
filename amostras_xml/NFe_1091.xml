@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35265846890465621177822204248070992735573914" versao="4.00">
+      <ide>
+        <cUF>35</cUF><natOp>VENDA</natOp><mod>55</mod><serie>1</serie>
+        <nNF>1091</nNF><dhEmi>2026-05-14T10:00:00-03:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest>
+      </ide>
+      <emit>
+        <CNPJ>12345678000199</CNPJ><xNome>DISTRIBUIDORA EXEMPLO LTDA</xNome>
+        <CNAE>4649499</CNAE><CRT>3</CRT>
+      </emit>
+      <dest>
+        <CNPJ>55666777000122</CNPJ><xNome>GAMA LOGISTICA LTDA</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>P-1004</cProd><xProd>CADERNO CAPA DURA 200FL</xProd>
+          <NCM>48202000</NCM><CFOP>5102</CFOP>
+          <qCom>9</qCom><vUnCom>1202.85</vUnCom><vProd>10825.65</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><orig>0</orig><CST>00</CST></ICMS00></ICMS>
+          <IBSCBS>
+            <CST>000</CST>
+            <cClassTrib>000001</cClassTrib>
+            <gIBSCBS>
+              <vBC>10825.65</vBC>
+              <gIBSUF><pIBSUF>0.10</pIBSUF><vIBSUF>10.83</vIBSUF></gIBSUF>
+              <gCBS><pCBS>0.90</pCBS><vCBS>97.43</vCBS></gCBS>
+            </gIBSCBS>
+          </IBSCBS>
+        </imposto>
+      </det>
+      <total><ICMSTot><vNF>10825.65</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+</nfeProc>

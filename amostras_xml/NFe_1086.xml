@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35267043584901101981048330259317204729738302" versao="4.00">
+      <ide>
+        <cUF>35</cUF><natOp>VENDA</natOp><mod>55</mod><serie>1</serie>
+        <nNF>1086</nNF><dhEmi>2026-01-24T10:00:00-03:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest>
+      </ide>
+      <emit>
+        <CNPJ>12345678000199</CNPJ><xNome>DISTRIBUIDORA EXEMPLO LTDA</xNome>
+        <CNAE>4649499</CNAE><CRT>3</CRT>
+      </emit>
+      <dest>
+        <CNPJ>11222333000144</CNPJ><xNome>BETA SUPRIMENTOS SA</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>P-1002</cProd><xProd>ROTEADOR WIFI 6 DUAL BAND</xProd>
+          <NCM>85176255</NCM><CFOP>5102</CFOP>
+          <qCom>16</qCom><vUnCom>1676.0</vUnCom><vProd>26816.0</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><orig>0</orig><CST>00</CST></ICMS00></ICMS>
+          <IBSCBS>
+            <CST>000</CST>
+            <cClassTrib>000001</cClassTrib>
+            <gIBSCBS>
+              <vBC>26816.0</vBC>
+              <gIBSUF><pIBSUF>0.10</pIBSUF><vIBSUF>26.82</vIBSUF></gIBSUF>
+              <gCBS><pCBS>0.90</pCBS><vCBS>241.34</vCBS></gCBS>
+            </gIBSCBS>
+          </IBSCBS>
+        </imposto>
+      </det>
+      <total><ICMSTot><vNF>26816.0</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+</nfeProc>

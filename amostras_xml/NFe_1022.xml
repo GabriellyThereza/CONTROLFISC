@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261373598981007083304180573297577629409255" versao="4.00">
+      <ide>
+        <cUF>35</cUF><natOp>VENDA</natOp><mod>55</mod><serie>1</serie>
+        <nNF>1022</nNF><dhEmi>2026-06-27T10:00:00-03:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest>
+      </ide>
+      <emit>
+        <CNPJ>12345678000199</CNPJ><xNome>DISTRIBUIDORA EXEMPLO LTDA</xNome>
+        <CNAE>4649499</CNAE><CRT>3</CRT>
+      </emit>
+      <dest>
+        <CNPJ>98765432000188</CNPJ><xNome>COMERCIAL ALFA LTDA</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>P-1004</cProd><xProd>CADERNO CAPA DURA 200FL</xProd>
+          <NCM>48202000</NCM><CFOP>5102</CFOP>
+          <qCom>3</qCom><vUnCom>3504.22</vUnCom><vProd>10512.66</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><orig>0</orig><CST>00</CST></ICMS00></ICMS>
+          
+        </imposto>
+      </det>
+      <total><ICMSTot><vNF>10512.66</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+</nfeProc>

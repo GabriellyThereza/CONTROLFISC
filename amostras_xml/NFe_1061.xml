@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35269154436378962430977323461684054604397239" versao="4.00">
+      <ide>
+        <cUF>35</cUF><natOp>VENDA</natOp><mod>55</mod><serie>1</serie>
+        <nNF>1061</nNF><dhEmi>2026-06-13T10:00:00-03:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest>
+      </ide>
+      <emit>
+        <CNPJ>12345678000199</CNPJ><xNome>DISTRIBUIDORA EXEMPLO LTDA</xNome>
+        <CNAE>4649499</CNAE><CRT>3</CRT>
+      </emit>
+      <dest>
+        <CNPJ>98765432000188</CNPJ><xNome>COMERCIAL ALFA LTDA</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>P-1005</cProd><xProd>SUPORTE METALICO MONITOR</xProd>
+          <NCM>73269090</NCM><CFOP>5102</CFOP>
+          <qCom>9</qCom><vUnCom>1886.88</vUnCom><vProd>16981.92</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><orig>0</orig><CST>00</CST></ICMS00></ICMS>
+          <IBSCBS>
+            <CST>000</CST>
+            <gIBSCBS>
+              <vBC>16981.92</vBC>
+              <gIBSUF><pIBSUF>0.10</pIBSUF><vIBSUF>16.98</vIBSUF></gIBSUF>
+              <gCBS><pCBS>0.90</pCBS><vCBS>152.84</vCBS></gCBS>
+            </gIBSCBS>
+          </IBSCBS>
+        </imposto>
+      </det>
+      <total><ICMSTot><vNF>16981.92</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+</nfeProc>

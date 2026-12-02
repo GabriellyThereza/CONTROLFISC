@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35267283214701799349712758625295272671429261" versao="4.00">
+      <ide>
+        <cUF>35</cUF><natOp>VENDA</natOp><mod>55</mod><serie>1</serie>
+        <nNF>1066</nNF><dhEmi>2026-05-22T10:00:00-03:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest>
+      </ide>
+      <emit>
+        <CNPJ>12345678000199</CNPJ><xNome>DISTRIBUIDORA EXEMPLO LTDA</xNome>
+        <CNAE>4649499</CNAE><CRT>3</CRT>
+      </emit>
+      <dest>
+        <CNPJ>11222333000144</CNPJ><xNome>BETA SUPRIMENTOS SA</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>P-1003</cProd><xProd>ORGANIZADOR PLASTICO 40L</xProd>
+          <NCM>39269090</NCM><CFOP>5102</CFOP>
+          <qCom>3</qCom><vUnCom>3414.27</vUnCom><vProd>10242.81</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><orig>0</orig><CST>00</CST></ICMS00></ICMS>
+          <IBSCBS>
+            <CST>000</CST>
+            <cClassTrib>000001</cClassTrib>
+            <gIBSCBS>
+              <vBC>10242.81</vBC>
+              <gIBSUF><pIBSUF>0.10</pIBSUF><vIBSUF>10.24</vIBSUF></gIBSUF>
+              <gCBS><pCBS>0.90</pCBS><vCBS>92.19</vCBS></gCBS>
+            </gIBSCBS>
+          </IBSCBS>
+        </imposto>
+      </det>
+      <total><ICMSTot><vNF>10242.81</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+</nfeProc>

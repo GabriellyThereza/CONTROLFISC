@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261662278483263108104298121566024825207145" versao="4.00">
+      <ide>
+        <cUF>35</cUF><natOp>VENDA</natOp><mod>55</mod><serie>1</serie>
+        <nNF>1113</nNF><dhEmi>2026-03-25T10:00:00-03:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest>
+      </ide>
+      <emit>
+        <CNPJ>12345678000199</CNPJ><xNome>DISTRIBUIDORA EXEMPLO LTDA</xNome>
+        <CNAE>4649499</CNAE><CRT>3</CRT>
+      </emit>
+      <dest>
+        <CNPJ>11222333000144</CNPJ><xNome>BETA SUPRIMENTOS SA</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>P-1006</cProd><xProd>MESA ESCRITORIO 1,40M</xProd>
+          <NCM>94036000</NCM><CFOP>5102</CFOP>
+          <qCom>10</qCom><vUnCom>3642.08</vUnCom><vProd>36420.8</vProd>
+        </prod>
+        <imposto>
+          <ICMS><ICMS00><orig>0</orig><CST>00</CST></ICMS00></ICMS>
+          <IBSCBS>
+            <CST>000</CST>
+            <gIBSCBS>
+              <vBC>36420.8</vBC>
+              <gIBSUF><pIBSUF>0.10</pIBSUF><vIBSUF>36.42</vIBSUF></gIBSUF>
+              <gCBS><pCBS>0.90</pCBS><vCBS>327.79</vCBS></gCBS>
+            </gIBSCBS>
+          </IBSCBS>
+        </imposto>
+      </det>
+      <total><ICMSTot><vNF>36420.8</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+</nfeProc>
