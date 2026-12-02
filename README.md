@@ -10,6 +10,4 @@ Acesse http://localhost:8080 no navegador.
 
 > 100%% Python padrão · nenhuma biblioteca externa · nenhum dado sai da máquina
 
-## Desenvolvido por
 
-**Lordam Intelligence** · 2024
